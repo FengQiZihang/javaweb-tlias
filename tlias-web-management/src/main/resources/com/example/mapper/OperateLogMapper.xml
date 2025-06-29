@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.mapper.OperateLogMapper">
+
+    <select id="list" resultType="java.util.Map">
+        select o.id as id,              -- operate_log表 所有列
+               o.operate_emp_id as operateEmpId,
+               o.operate_time as operateTime,
+               o.class_name as className,
+               o.method_name as methodName,
+               o.method_params as methodParams,
+               o.return_value as returnValue,
+               o.cost_time as costTime,
+               e.name as operateEmpName -- 额外列：操作人姓名
+        from operate_log o
+                 left join emp e on o.operate_emp_id = e.id
+        order by o.operate_time desc
+    </select>
+</mapper>

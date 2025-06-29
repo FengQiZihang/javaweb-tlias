@@ -1,6 +1,7 @@
 package com.example.controller;
 
 import lombok.extern.slf4j.Slf4j;
+import com.example.anno.LogOperation;
 import com.example.pojo.Dept;
 import com.example.pojo.Result;
 import com.example.service.DeptService;
@@ -30,6 +31,7 @@ public class DeptController {
     /**
      * 删除部门
      */
+    @LogOperation
     @DeleteMapping
     public Result delete(Integer id) {
         log.info("删除部门：{}", id);
@@ -40,6 +42,7 @@ public class DeptController {
     /**
      * 新增部门
      */
+    @LogOperation
     @PostMapping
     public Result add(@RequestBody Dept dept) {
         log.info("新增部门：{}", dept);
@@ -60,6 +63,7 @@ public class DeptController {
     /**
      * 修改部门
      */
+    @LogOperation
     @PutMapping
     public Result update(@RequestBody Dept dept) {
         log.info("修改部门：{}", dept);

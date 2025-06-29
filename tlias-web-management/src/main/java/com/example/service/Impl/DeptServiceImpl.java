@@ -1,6 +1,8 @@
 package com.example.service.Impl;
 
+import com.example.exception.BusinessException;
 import com.example.mapper.DeptMapper;
+import com.example.mapper.EmpMapper;
 import com.example.pojo.Dept;
 import com.example.service.DeptService;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,8 +16,8 @@ public class DeptServiceImpl implements DeptService {
 
     @Autowired
     private DeptMapper deptMapper;
-//    @Autowired
-//    private EmpMapper empMapper;
+    @Autowired
+    private EmpMapper empMapper;
 
     @Override
     public List<Dept> findAll() {
@@ -24,11 +26,11 @@ public class DeptServiceImpl implements DeptService {
 
     @Override
     public void deleteById(Integer id) {
-//        // 1.判断部门下是否有员工， 如果有， 需要提示错误信息
-//        Integer count = empMapper.countByDeptId(id);
-//        if (count > 0) {
-//            throw new BusinessException("部门下有员工， 不能删除");
-//        }
+        // 1.判断部门下是否有员工， 如果有， 需要提示错误信息
+        Integer count = empMapper.countByDeptId(id);
+        if (count > 0) {
+            throw new BusinessException("部门下有员工， 不能删除");
+        }
         // 2.删除部门信息
         deptMapper.deleteById(id);
     }

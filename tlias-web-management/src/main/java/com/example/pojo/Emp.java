@@ -1,5 +1,6 @@
 package com.example.pojo;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.Data;
 
 import java.time.LocalDate;
@@ -13,7 +14,8 @@ import java.util.List;
 public class Emp {
     private Integer id; //ID,主键
     private String username; //用户名
-    private String password; //密码
+    @JsonIgnore // 忽略密码字段，避免在前端暴露
+    private String password; //密码 默认是123456
     private String name; //姓名
     private Integer gender; //性别, 1:男, 2:女
     private String phone; //手机号
@@ -29,5 +31,4 @@ public class Emp {
     private String deptName;
     // 封装工作经历信息
     private List<EmpExpr> exprList;
-
 }

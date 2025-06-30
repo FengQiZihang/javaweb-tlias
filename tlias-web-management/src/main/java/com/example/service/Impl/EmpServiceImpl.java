@@ -12,6 +12,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.CollectionUtils;
+import org.springframework.util.DigestUtils;
 
 import java.time.LocalDateTime;
 import java.util.HashMap;
@@ -65,6 +66,7 @@ public class EmpServiceImpl implements EmpService {
     public void save(Emp emp) {
         try {
             // 1、补全基础字段，保存员工基本信息
+            emp.setPassword( DigestUtils.md5DigestAsHex("123456".getBytes()));
             emp.setCreateTime(LocalDateTime.now());
             emp.setUpdateTime(LocalDateTime.now());
             empMapper.insert(emp);
@@ -126,6 +128,9 @@ public class EmpServiceImpl implements EmpService {
 
     @Override
     public LoginInfo login(Emp emp) {
+        // 使用MD5加密密码
+        emp.setPassword(DigestUtils.md5DigestAsHex(emp.getPassword().getBytes()));
+        // 根据用户名和加密后的密码查询员工信息
         Emp empLogin = empMapper.getUsernameAndPassword(emp);
         if (empLogin != null) {
             //1. 生成JWT令牌

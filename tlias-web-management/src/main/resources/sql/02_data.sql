@@ -1,4 +1,4 @@
-INSERT INTO dept VALUES
+insert into dept values
                      (1,'学工部','2023-09-25 09:47:40','2023-09-25 09:47:40'),
                      (2,'教研部','2023-09-25 09:47:40','2023-10-09 15:17:04'),
                      (3,'咨询部','2023-09-25 09:47:40','2023-11-30 21:26:24'),
@@ -6,40 +6,40 @@ INSERT INTO dept VALUES
                      (5,'人事部','2023-09-25 09:47:40','2023-09-25 09:47:40'),
                      (6,'行政部','2023-11-30 20:56:37','2023-11-30 20:56:37');
 
-INSERT INTO emp VALUES
-                    (1,'shinaian','123456','施耐庵',1,'13309090001',4,15000,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2000-01-01',2,'2023-10-20 16:35:33','2023-11-16 16:11:26'),
-                    (2,'songjiang','123456','宋江',1,'13309090002',2,8600,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2015-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:37'),
-                    (3,'lujunyi','123456','卢俊义',1,'13309090003',2,8900,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2008-05-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:39'),
-                    (4,'wuyong','123456','吴用',1,'13309090004',2,9200,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2007-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:41'),
-                    (5,'gongsunsheng','123456','公孙胜',1,'13309090005',2,9500,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2012-12-05',2,'2023-10-20 16:35:33','2023-10-20 16:35:43'),
-                    (6,'huosanniang','123456','扈三娘',2,'13309090006',3,6500,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2013-09-05',1,'2023-10-20 16:35:33','2023-10-20 16:35:45'),
-                    (7,'chaijin','123456','柴进',1,'13309090007',1,4700,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2005-08-01',1,'2023-10-20 16:35:33','2023-10-20 16:35:47'),
-                    (8,'likui','123456','李逵',1,'13309090008',1,4800,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2014-11-09',1,'2023-10-20 16:35:33','2023-10-20 16:35:49'),
-                    (9,'wusong','123456','武松',1,'13309090009',1,4900,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2011-03-11',1,'2023-10-20 16:35:33','2023-10-20 16:35:51'),
-                    (10,'linchong','123456','林冲',1,'13309090010',1,5000,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2013-09-05',1,'2023-10-20 16:35:33','2023-10-20 16:35:53'),
-                    (11,'huyanzhuo','123456','呼延灼',1,'13309090011',2,9700,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2007-02-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:55'),
-                    (12,'xiaoliguang','123456','小李广',1,'13309090012',2,10000,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2008-08-18',2,'2023-10-20 16:35:33','2023-10-20 16:35:57'),
-                    (13,'yangzhi','123456','杨志',1,'13309090013',1,5300,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2012-11-01',1,'2023-10-20 16:35:33','2023-10-20 16:35:59'),
-                    (14,'shijin','123456','史进',1,'13309090014',2,10600,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2002-08-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:01'),
-                    (15,'sunerniang','123456','孙二娘',2,'13309090015',2,10900,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2011-05-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:03'),
-                    (16,'luzhishen','123456','鲁智深',1,'13309090016',2,9600,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2010-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:05'),
-                    (17,'liying','12345678','李应',1,'13309090017',1,5800,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2015-03-21',1,'2023-10-20 16:35:33','2023-10-20 16:36:07'),
-                    (18,'shiqian','123456','时迁',1,'13309090018',2,10200,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2015-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:09'),
-                    (19,'gudasao','123456','顾大嫂',2,'13309090019',2,10500,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2008-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:11'),
-                    (20,'ruanxiaoer','123456','阮小二',1,'13309090020',2,10800,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2018-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:13'),
-                    (21,'ruanxiaowu','123456','阮小五',1,'13309090021',5,5200,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2015-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:15'),
-                    (22,'ruanxiaoqi','123456','阮小七',1,'13309090022',5,5500,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2016-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:17'),
-                    (23,'ruanji','123456','阮籍',1,'13309090023',5,5800,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2012-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:19'),
-                    (24,'tongwei','123456','童威',1,'13309090024',5,5000,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2006-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:21'),
-                    (25,'tongmeng','123456','童猛',1,'13309090025',5,4800,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2002-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:23'),
-                    (26,'yanshun','123456','燕顺',1,'13309090026',5,5400,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2011-01-01',3,'2023-10-20 16:35:33','2023-11-08 22:12:46'),
-                    (27,'lijun','123456','李俊',1,'13309090027',2,6600,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2004-01-01',2,'2023-10-20 16:35:33','2023-11-16 17:56:59'),
-                    (28,'lizhong','123456','李忠',1,'13309090028',5,5000,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2007-01-01',3,'2023-10-20 16:35:33','2023-11-17 16:34:22'),
-                    (30,'liyun','123456','李云',1,'13309090030',NULL,NULL,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2020-03-01',NULL,'2023-10-20 16:35:33','2023-10-20 16:36:31'),
-                    (31,'linghuchong','123456','令狐冲',1,'18809091212',2,6800,'https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg','2023-10-19',2,'2023-10-20 20:44:54','2023-11-09 09:41:04');
+insert into emp values
+                    (1,'shinaian','e10adc3949ba59abbe56e057f20f883e','施耐庵',1,'13309090001',4,15000,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2000-01-01',2,'2023-10-20 16:35:33','2023-11-16 16:11:26'),
+                    (2,'songjiang','e10adc3949ba59abbe56e057f20f883e','宋江',1,'13309090002',2,8600,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2015-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:37'),
+                    (3,'lujunyi','e10adc3949ba59abbe56e057f20f883e','卢俊义',1,'13309090003',2,8900,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2008-05-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:39'),
+                    (4,'wuyong','e10adc3949ba59abbe56e057f20f883e','吴用',1,'13309090004',2,9200,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2007-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:41'),
+                    (5,'gongsunsheng','e10adc3949ba59abbe56e057f20f883e','公孙胜',1,'13309090005',2,9500,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2012-12-05',2,'2023-10-20 16:35:33','2023-10-20 16:35:43'),
+                    (6,'huosanniang','e10adc3949ba59abbe56e057f20f883e','扈三娘',2,'13309090006',3,6500,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2013-09-05',1,'2023-10-20 16:35:33','2023-10-20 16:35:45'),
+                    (7,'chaijin','e10adc3949ba59abbe56e057f20f883e','柴进',1,'13309090007',1,4700,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2005-08-01',1,'2023-10-20 16:35:33','2023-10-20 16:35:47'),
+                    (8,'likui','e10adc3949ba59abbe56e057f20f883e','李逵',1,'13309090008',1,4800,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2014-11-09',1,'2023-10-20 16:35:33','2023-10-20 16:35:49'),
+                    (9,'wusong','e10adc3949ba59abbe56e057f20f883e','武松',1,'13309090009',1,4900,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2011-03-11',1,'2023-10-20 16:35:33','2023-10-20 16:35:51'),
+                    (10,'linchong','e10adc3949ba59abbe56e057f20f883e','林冲',1,'13309090010',1,5000,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2013-09-05',1,'2023-10-20 16:35:33','2023-10-20 16:35:53'),
+                    (11,'huyanzhuo','e10adc3949ba59abbe56e057f20f883e','呼延灼',1,'13309090011',2,9700,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2007-02-01',2,'2023-10-20 16:35:33','2023-10-20 16:35:55'),
+                    (12,'xiaoliguang','e10adc3949ba59abbe56e057f20f883e','小李广',1,'13309090012',2,10000,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2008-08-18',2,'2023-10-20 16:35:33','2023-10-20 16:35:57'),
+                    (13,'yangzhi','e10adc3949ba59abbe56e057f20f883e','杨志',1,'13309090013',1,5300,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2012-11-01',1,'2023-10-20 16:35:33','2023-10-20 16:35:59'),
+                    (14,'shijin','e10adc3949ba59abbe56e057f20f883e','史进',1,'13309090014',2,10600,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2002-08-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:01'),
+                    (15,'sunerniang','e10adc3949ba59abbe56e057f20f883e','孙二娘',2,'13309090015',2,10900,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2011-05-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:03'),
+                    (16,'luzhishen','e10adc3949ba59abbe56e057f20f883e','鲁智深',1,'13309090016',2,9600,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2010-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:05'),
+                    (17,'liying','e10adc3949ba59abbe56e057f20f883e','李应',1,'13309090017',1,5800,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2015-03-21',1,'2023-10-20 16:35:33','2023-10-20 16:36:07'),
+                    (18,'shiqian','e10adc3949ba59abbe56e057f20f883e','时迁',1,'13309090018',2,10200,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2015-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:09'),
+                    (19,'gudasao','e10adc3949ba59abbe56e057f20f883e','顾大嫂',2,'13309090019',2,10500,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2008-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:11'),
+                    (20,'ruanxiaoer','e10adc3949ba59abbe56e057f20f883e','阮小二',1,'13309090020',2,10800,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2018-01-01',2,'2023-10-20 16:35:33','2023-10-20 16:36:13'),
+                    (21,'ruanxiaowu','e10adc3949ba59abbe56e057f20f883e','阮小五',1,'13309090021',5,5200,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2015-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:15'),
+                    (22,'ruanxiaoqi','e10adc3949ba59abbe56e057f20f883e','阮小七',1,'13309090022',5,5500,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2016-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:17'),
+                    (23,'ruanji','e10adc3949ba59abbe56e057f20f883e','阮籍',1,'13309090023',5,5800,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2012-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:19'),
+                    (24,'tongwei','e10adc3949ba59abbe56e057f20f883e','童威',1,'13309090024',5,5000,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2006-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:21'),
+                    (25,'tongmeng','e10adc3949ba59abbe56e057f20f883e','童猛',1,'13309090025',5,4800,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2002-01-01',3,'2023-10-20 16:35:33','2023-10-20 16:36:23'),
+                    (26,'yanshun','e10adc3949ba59abbe56e057f20f883e','燕顺',1,'13309090026',5,5400,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2011-01-01',3,'2023-10-20 16:35:33','2023-11-08 22:12:46'),
+                    (27,'lijun','e10adc3949ba59abbe56e057f20f883e','李俊',1,'13309090027',2,6600,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2004-01-01',2,'2023-10-20 16:35:33','2023-11-16 17:56:59'),
+                    (28,'lizhong','e10adc3949ba59abbe56e057f20f883e','李忠',1,'13309090028',5,5000,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2007-01-01',3,'2023-10-20 16:35:33','2023-11-17 16:34:22'),
+                    (30,'liyun','e10adc3949ba59abbe56e057f20f883e','李云',1,'13309090030',NULL,NULL,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2020-03-01',NULL,'2023-10-20 16:35:33','2023-10-20 16:36:31'),
+                    (31,'linghuchong','e10adc3949ba59abbe56e057f20f883e','令狐冲',1,'18809091212',2,6800,'https://zzh-javaweb-ai-tlias.oss-cn-beijing.aliyuncs.com/2025/06/c8ccead6-b862-4da4-b009-aa3073d2f57a.png','2023-10-19',2,'2023-10-20 20:44:54','2023-11-09 09:41:04');
 
 -- 1. 五位员工各一段经历
-INSERT INTO emp_expr (emp_id, `begin`, `end`, company, job) VALUES
+insert into emp_expr (emp_id, `begin`, `end`, company, job) values
                                                                 (1, '2013-06-01', '2017-06-01', '华为技术有限公司',                 '软件工程师'),
                                                                 (2, '2014-04-01', '2018-04-01', '腾讯科技（深圳）有限公司',           '产品经理'),
                                                                 (3, '2015-05-01', '2019-05-01', '阿里巴巴（中国）网络技术有限公司',   '高级开发工程师'),
@@ -47,7 +47,7 @@ INSERT INTO emp_expr (emp_id, `begin`, `end`, company, job) VALUES
                                                                 (5, '2016-09-01', '2020-09-01', '京东集团',                         '运维工程师');
 
 -- 2. 三位员工各两段经历
-INSERT INTO emp_expr (emp_id, `begin`, `end`, company, job) VALUES
+insert into emp_expr (emp_id, `begin`, `end`, company, job) values
                                                                 -- 员工 6
                                                                 (6,  '2011-03-01', '2014-03-01', '网易（杭州）网络有限公司',         '前端工程师'),
                                                                 (6,  '2014-06-01', '2018-06-01', '拼多多科技有限公司',               '高级开发工程师'),
@@ -59,7 +59,7 @@ INSERT INTO emp_expr (emp_id, `begin`, `end`, company, job) VALUES
                                                                 (8,  '2013-08-01', '2017-08-01', '字节跳动科技有限公司',             '算法工程师');
 
 -- 3. 两位员工各三段经历
-INSERT INTO emp_expr (emp_id, `begin`, `end`, company, job) VALUES
+insert into emp_expr (emp_id, `begin`, `end`, company, job) values
                                                                 -- 员工 9
                                                                 (9,  '2009-01-01', '2012-01-01', '中国移动通信集团',                 '网络工程师'),
                                                                 (9,  '2012-03-01', '2015-03-01', '中国电信集团',                     '系统工程师'),
@@ -69,7 +69,7 @@ INSERT INTO emp_expr (emp_id, `begin`, `end`, company, job) VALUES
                                                                 (10, '2013-04-01', '2016-04-01', '中国建设银行',                     '数据工程师'),
                                                                 (10, '2016-06-01', '2019-06-01', '中国农业银行',                     '风险控制专员');
 
-INSERT INTO clazz VALUES
+insert into clazz values
                       (1,'JavaEE就业163期','212','2024-04-30','2024-06-29',10,1,'2024-06-01 17:08:23','2024-06-01 17:39:58'),
                       (2,'前端就业90期','210','2024-07-10','2024-01-20',3,2,'2024-06-01 17:45:12','2024-06-01 17:45:12'),
                       (3,'JavaEE就业165期','108','2024-06-15','2024-12-25',6,1,'2024-06-01 17:45:40','2024-06-01 17:45:40'),
@@ -78,7 +78,7 @@ INSERT INTO clazz VALUES
                       (6,'JavaEE就业167期','325','2024-11-20','2024-05-10',36,1,'2024-11-15 11:35:46','2024-12-13 14:31:24');
 
 
-INSERT INTO student VALUES
+insert into student values
                         (1,'段誉','2022000001',1,'18800000001','110120000300200001',1,'北京市昌平区建材城西路1号',1,'2021-07-01',2,0,0,'2024-11-14 21:22:19','2024-11-15 16:20:59'),
                         (2,'萧峰','2022000002',1,'18800210003','110120000300200002',1,'北京市昌平区建材城西路2号',2,'2022-07-01',1,0,0,'2024-11-14 21:22:19','2024-11-14 21:22:19'),
                         (3,'虚竹','2022000003',1,'18800013001','110120000300200003',1,'北京市昌平区建材城西路3号',2,'2024-07-01',1,0,0,'2024-11-14 21:22:19','2024-11-14 21:22:19'),

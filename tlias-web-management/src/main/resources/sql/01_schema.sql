@@ -1,26 +1,31 @@
+-- 创建数据库
+create database if not exists tlias default charset utf8mb4 collate utf8mb4_general_ci;
+-- 使用数据库
+use tlias;
+
 -- 删除已有表（注意顺序：先删子表再删父表）
-DROP TABLE IF EXISTS emp;
-DROP TABLE IF EXISTS dept;
-DROP TABLE IF EXISTS emp_expr;
-DROP TABLE IF EXISTS emp_log;
-DROP TABLE IF EXISTS clazz;
-DROP TABLE IF EXISTS student;
-DROP TABLE IF EXISTS operate_log;
-DROP TABLE IF EXISTS emp_login_log;
+drop table if exists emp;
+drop table if exists dept;
+drop table if exists emp_expr;
+drop table if exists emp_log;
+drop table if exists clazz;
+drop table if exists student;
+drop table if exists operate_log;
+drop table if exists emp_login_log;
 
 -- 部门表
-CREATE TABLE dept (
-                      id int unsigned PRIMARY KEY AUTO_INCREMENT COMMENT 'ID, 主键',
-                      name varchar(10) NOT NULL UNIQUE COMMENT '部门名称',
-                      create_time datetime DEFAULT NULL COMMENT '创建时间',
-                      update_time datetime DEFAULT NULL COMMENT '修改时间'
-) COMMENT '部门表';
+create table dept (
+                      id int unsigned primary key auto_increment comment 'ID, 主键',
+                      name varchar(10) NOT NULL UNIQUE comment '部门名称',
+                      create_time datetime DEFAULT NULL comment '创建时间',
+                      update_time datetime DEFAULT NULL comment '修改时间'
+) comment '部门表';
 
 -- 员工表
-CREATE TABLE emp(
+create table emp(
                     id int unsigned primary key auto_increment comment 'ID,主键',
                     username varchar(20) not null unique comment '用户名',
-                    password varchar(32) default '123456' comment '密码',
+                    password varchar(32) comment '密码',
                     name varchar(10) not null comment '姓名',
                     gender tinyint unsigned not null comment '性别, 1:男, 2:女',
                     phone char(11) not null unique comment '手机号',

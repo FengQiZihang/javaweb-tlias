@@ -25,7 +25,7 @@ create table dept (
 create table emp(
                     id int unsigned primary key auto_increment comment 'ID,主键',
                     username varchar(20) not null unique comment '用户名',
-                    password varchar(32) comment '密码',
+                    password varchar(32) comment '密码(默认为123456)',
                     name varchar(10) not null comment '姓名',
                     gender tinyint unsigned not null comment '性别, 1:男, 2:女',
                     phone char(11) not null unique comment '手机号',

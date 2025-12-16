@@ -112,16 +112,18 @@
 
     <!--统计员工职位人数-->
     <select id="countEmpJobData" resultType="java.util.Map">
-        select
-            (case
-                 when job = 1 then '班主任'
-                 when job = 2 then '讲师'
-                 when job = 3 then '学工主管'
-                 when job = 4 then '教研主管'
-                 when job = 5 then '咨询师'
-                 else '其他' end) as job_name,
-            count(*) as emp_count
-        from emp group by job order by emp_count;
+        select job_name, sum(emp_count) as emp_count from (
+            select
+                (case
+                     when job = 1 then '班主任'
+                     when job = 2 then '讲师'
+                     when job = 3 then '学工主管'
+                     when job = 4 then '教研主管'
+                     when job = 5 then '咨询师'
+                     else '其他' end) as job_name,
+                count(*) as emp_count
+            from emp group by job
+        ) t group by job_name order by emp_count;
     </select>
 
     <!--统计性别人数-->

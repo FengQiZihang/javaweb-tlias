@@ -54,6 +54,5 @@ public interface StudentMapper {
     /**
      * 统计班级学员人数
      */
-    @Select("select c.name clazz_name , count(s.id) student_total from clazz c  left join student s on s.clazz_id = c.id group by c.name order by student_total")
     List<Map<String, Object>> countStudentCountData();
 }

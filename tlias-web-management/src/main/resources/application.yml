@@ -1,9 +1,13 @@
 spring:
   application:
     name: tlias-web-management
+  output:
+    ansi:
+      enabled: always
+
   #  配置数据库连接信息
   datasource:
-    url: jdbc:mysql://localhost:3306/tlias
+    url: jdbc:mysql://127.0.0.1:3306/tlias
     driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
     password: 1234
@@ -31,3 +35,6 @@ aliyun:
     endpoint: https://oss-cn-beijing.aliyuncs.com
     bucketName: zzh-javaweb-ai-tlias
     region: cn-beijing
+
+server:
+  port: 8080

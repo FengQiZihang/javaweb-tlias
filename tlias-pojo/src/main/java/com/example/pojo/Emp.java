@@ -1,6 +1,6 @@
 package com.example.pojo;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
 
 import java.time.LocalDate;
@@ -14,7 +14,7 @@ import java.util.List;
 public class Emp {
     private Integer id; //ID,主键
     private String username; //用户名
-    @JsonIgnore // 忽略密码字段，避免在前端暴露
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY) // 允许接收前端传来的密码，但不返回给前端
     private String password; //密码 默认是123456
     private String name; //姓名
     private Integer gender; //性别, 1:男, 2:女

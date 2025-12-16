@@ -16,9 +16,9 @@ drop table if exists emp_login_log;
 -- 部门表
 create table dept (
                       id int unsigned primary key auto_increment comment 'ID, 主键',
-                      name varchar(10) NOT NULL UNIQUE comment '部门名称',
-                      create_time datetime DEFAULT NULL comment '创建时间',
-                      update_time datetime DEFAULT NULL comment '修改时间'
+                      name varchar(10) not null unique comment '部门名称',
+                      create_time datetime default null comment '创建时间',
+                      update_time datetime default null comment '修改时间'
 ) comment '部门表';
 
 -- 员工表

@@ -16,5 +16,5 @@ public class StudentQueryParam {
 
     private String name; // 学员姓名
     private Integer degree; // 学历
-    private Integer classId; // 班级ID
+    private Integer clazzId; // 班级ID
 }

@@ -14,8 +14,8 @@
             <if test="degree != null">
                 and s.degree = #{degree}
             </if>
-            <if test="classId != null">
-                and s.clazz_id = #{classId}
+            <if test="clazzId != null">
+                and s.clazz_id = #{clazzId}
             </if>
         </where>
         order by s.update_time desc
@@ -91,6 +91,16 @@
         from student
         group by degree
         order by value;
+    </select>
+
+    <!--班级学生人数统计（只返回有学生的班级）-->
+    <select id="countStudentCountData" resultType="java.util.Map">
+        select c.name as clazz_name, count(s.id) as student_total
+        from clazz c
+        inner join student s on c.id = s.clazz_id
+        group by c.id, c.name
+        having count(s.id) > 0
+        order by student_total desc;
     </select>
 
 </mapper>

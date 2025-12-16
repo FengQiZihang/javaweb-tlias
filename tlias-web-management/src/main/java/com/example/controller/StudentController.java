@@ -64,12 +64,12 @@ public class StudentController {
     }
 
     /**
-     * 删除员工信息
+     * 删除学员信息
      */
     @LogOperation
     @DeleteMapping("/{ids}")
     public Result delete(@PathVariable List<Integer> ids) {
-        log.info("删除员工: {}", ids);
+        log.info("删除学员: {}", ids);
         studentService.delete(ids);
         return Result.success();
     }

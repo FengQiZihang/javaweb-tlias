@@ -55,4 +55,10 @@ public interface StudentMapper {
      * 统计班级学员人数
      */
     List<Map<String, Object>> countStudentCountData();
+
+    /**
+     * 根据班级ID统计学生数量
+     */
+    @Select("select count(*) from student where clazz_id = #{clazzId}")
+    Integer countByClazzId(Integer clazzId);
 }

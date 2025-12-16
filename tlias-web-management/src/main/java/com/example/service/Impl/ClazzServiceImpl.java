@@ -1,6 +1,8 @@
 package com.example.service.Impl;
 
+import com.example.exception.BusinessException;
 import com.example.mapper.ClazzMapper;
+import com.example.mapper.StudentMapper;
 import com.example.pojo.Clazz;
 import com.example.pojo.ClazzQueryParam;
 import com.example.pojo.PageResult;
@@ -18,6 +20,9 @@ public class ClazzServiceImpl implements ClazzService {
 
     @Autowired
     private ClazzMapper clazzMapper;
+
+    @Autowired
+    private StudentMapper studentMapper;
 
     @Override
     public PageResult<Clazz> page(ClazzQueryParam clazzQueryParam) {
@@ -58,6 +63,12 @@ public class ClazzServiceImpl implements ClazzService {
 
     @Override
     public void delete(Integer id) {
+        // 1.判断班级下是否有学生， 如果有， 需要提示错误信息
+        Integer count = studentMapper.countByClazzId(id);
+        if (count > 0) {
+            throw new BusinessException("班级下有学生， 不能删除");
+        }
+        // 2.删除班级信息
         clazzMapper.deleteById(id);
     }
 }
